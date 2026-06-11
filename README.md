@@ -2,22 +2,35 @@
 
 🎓 B.Tech Student (Artificial Intelligence)
 
-💻 Currently Learning
+## 💻 Currently Learning
 
 * Python
-* Data Structures & Algorithms
+* Data Structures & Algorithms (DSA)
 * Artificial Intelligence
 
-🚀 Projects
+## 🚀 Projects
 
 * Calculator
 * Contact Book
 * Number Guessing Game
 
-🌱 Current Goal
-Building Python projects and strengthening my DSA skills.
+## 🛠️ Skills
 
-📫 GitHub
-github.com/mahisinghcoder
+* Python
+* Git & GitHub
+* Problem Solving
+* Basic Programming Concepts
 
-✨ Learning one project at a time.
+## 🌱 Current Goal
+
+Building Python projects, strengthening my DSA skills, and preparing for AI development.
+
+## 📫 Connect With Me
+
+GitHub: github.com/mahisinghcoder
+
+## ✨ About Me
+
+I am a B.Tech AI student passionate about learning programming and building projects. Currently, I am focused on improving my Python skills, learning Data Structures & Algorithms, and exploring the field of Artificial Intelligence.
+
+⭐ Learning one project at a time and improving every day.
